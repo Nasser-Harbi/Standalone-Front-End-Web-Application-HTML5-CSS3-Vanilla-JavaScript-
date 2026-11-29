@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Jeddah - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="top">
+    <h1>Discover Jeddah</h1>
+    <p>A Simple Guide to Heritage, Culture, and the Red Sea</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Tours</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main>
+    <section>
+      <h2>Book a Tour / Contact Us</h2>
+      <p>Fill out the form below to request a tour booking or ask a question:</p>
+
+      <form id="booking-form" action="#" method="post">
+        <label for="visitor-name">Full Name:</label>
+        <input type="text" id="visitor-name" name="visitorName" required placeholder="Enter your full name">
+
+        <label for="visitor-email">Email Address:</label>
+        <input type="email" id="visitor-email" name="visitorEmail" required placeholder="name@example.com">
+
+        <label for="tour-choice">Select Tour Package:</label>
+        <select id="tour-choice" name="tourChoice" required>
+          <option value="">-- Choose a Tour --</option>
+          <option value="Al-Balad Heritage Walk">Al-Balad Heritage Walk (120 SAR)</option>
+          <option value="Corniche Sunset Tour">Corniche Sunset Tour (90 SAR)</option>
+          <option value="Red Sea Boat Trip">Red Sea Boat Trip (250 SAR)</option>
+          <option value="Full-Day Jeddah City Tour">Full-Day Jeddah City Tour (380 SAR)</option>
+        </select>
+
+        <p class="form-label-text">Preferred Time:</p>
+        <input type="radio" id="time-morning" name="timeSlot" value="Morning" checked>
+        <label for="time-morning" class="inline-label">Morning (9:00 AM)</label>
+        <input type="radio" id="time-evening" name="timeSlot" value="Evening">
+        <label for="time-evening" class="inline-label">Evening (4:30 PM)</label>
+
+        <label for="visitor-message">Message or Group Size:</label>
+        <textarea id="visitor-message" name="visitorMessage" required placeholder="Write your group size or question here..."></textarea>
+
+        <button type="submit">Submit Request</button>
+      </form>
+
+      <p id="form-result"></p>
+    </section>
+
+    <section>
+      <h2>Our Office Information</h2>
+      <ul>
+        <li><b>Address:</b> Al-Balad Gate, Jeddah, Saudi Arabia</li>
+        <li><b>Email:</b> info@discoverjeddah.sa</li>
+        <li><b>Phone:</b> +966 12 555 0199</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 Discover Jeddah - SE310 Final Project</p>
+    <p><a href="#top">Back to Top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
