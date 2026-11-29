@@ -1,119 +1,77 @@
-Discover Jeddah
+# Discover Jeddah — Interactive Multimedia Tourism Website
 
-A lightweight, responsive, five-page interactive multimedia website highlighting Jeddah's cultural heritage, Red Sea waterfront, guided tour packages, and local visitor information. Built from scratch with pure HTML5, CSS3, and Vanilla JavaScript—no external frameworks, libraries, or back-end server required.
+A responsive, multi-page static website showcasing **Jeddah, Saudi Arabia** — featuring Historic Al-Balad, the Jeddah Corniche, and the Red Sea coastline. Built with pure **HTML5**, **CSS3**, and **vanilla JavaScript**, with zero external frameworks or backend dependencies.
 
-Features
+---
 
-5 Interconnected Semantic Pages: Clean HTML5 structure (<header>, <nav>, <main>, <section>, <footer>) with consistent navigation and active-page highlighting.
+## Features
 
-Responsive Desktop & Mobile Layout: Uses Flexbox, CSS Grid, horizontal table scrolling, and a mobile breakpoint (@media (max-width: 768px)) for smooth viewing across screen sizes.
+- **5 Interconnected Semantic Pages:** Consistent `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer>` structure with active-page navigation and Back-to-Top links.
+- **Responsive Design:** Shared external stylesheet (`style.css`) using Flexbox, CSS Grid, and a mobile breakpoint (`@media (max-width: 768px)`) that stacks layouts vertically and enables horizontal scrolling for data tables.
+- **Embedded Local Multimedia:** Local JPEG landmark photography with descriptive `alt` text, plus native HTML5 `<audio>` and `<video>` players with playback controls.
+- **4 Client-Side JavaScript Interactions:**
+  1. **Travel Tip Switcher (`index.html`):** Cycles through local Jeddah travel tips on button click without reloading the page.
+  2. **Section Hover Highlight (`about.html`):** Dynamically highlights the "Why Visit Jeddah?" section on mouse hover (`mouseenter` / `mouseleave`).
+  3. **Show / Hide Tour Schedule (`services.html`):** Toggles the daily departure schedule visibility and updates the button label.
+  4. **Booking Form Validation & Confirmation (`contact.html`):** Combines HTML5 form validation with custom JavaScript checks, browser alert confirmation, on-page status output, and automatic form reset.
 
-Local Embedded Multimedia: Displays local landmark photography with descriptive alt text plus playable HTML5 <audio> and <video> clips.
+---
 
-4 Client-Side JavaScript Interactions:
+## Tech Stack
 
-Travel Tip Switcher (index.html): Cycles through curated local travel tips on button click without reloading.
+- **HTML5** — Semantic structure, tables, lists, forms, and native audio/video elements
+- **CSS3** — External stylesheet, Box Model, Flexbox, CSS Grid, and responsive media queries
+- **JavaScript (ES6)** — DOM manipulation (`getElementById`) and event listeners (`click`, `mouseenter`, `mouseleave`, `submit`)
 
-Hover Highlight (about.html): Highlights the "Why Visit Jeddah?" section on mouse hover and resets on mouse leave.
+---
 
-Show / Hide Schedule (services.html): Toggles the daily tour departure schedule and updates the button label dynamically.
+## Project Structure
 
-Booking Form Validation & Confirmation (contact.html): Combines HTML5 input validation with custom JavaScript checks, displays a confirmation alert and on-page summary, and resets the form.
-
-Standards-Compliant Code: Validated with the W3C HTML and CSS Validators with zero errors.
-
-Tech Stack
-
-HTML5 — Semantic structure, tables, lists, forms, and native audio/video playback
-
-CSS3 — Shared external stylesheet (style.css), Box Model, Flexbox, CSS Grid, and responsive media queries
-
-JavaScript (ES6) — DOM manipulation (getElementById) and event handling (click, mouseenter, mouseleave, submit)
-
-Project Structure
-
+```text
 discover-jeddah/
-├── index.html                          # Home page, highlights, planning steps, tip switcher
-├── about.html                          # Background, hover-highlight benefits list, UNESCO quote
-├── services.html                       # Tour packages comparison table, schedule toggle, 2x2 grid
-├── gallery.html                        # 3-column photo gallery, HTML5 audio & video players
-├── contact.html                        # Validated booking form & visitor office info
-├── style.css                           # Shared external stylesheet for all pages
-├── script.js                           # Shared client-side interactivity script
-├── imagesalbalad.jpg                   # Local photo: Historic Al-Balad
-├── imagescorniche.jpg                  # Local photo: Jeddah Corniche
-├── imagesredsea.jpg                    # Local photo: Red Sea Coast
-├── jeddah-audio.mp3                    # Local HTML5 audio clip
-├── jeddah-video.mp4                    # Local HTML5 video clip
-├── Discover_Jeddah_Project_Report.pdf  # Standalone technical project report
-└── README.md                           # Project documentation
+├── index.html          # Home page: overview, travel tip switcher, top places, planning steps
+├── about.html          # About page: site overview, hover-highlight list, UNESCO quote & link
+├── services.html       # Tours page: pricing table, show/hide schedule, 2x2 inclusions grid
+├── gallery.html        # Gallery page: 3-column photo gallery, MP3 audio & MP4 video players
+├── contact.html        # Contact page: validated booking form and office contact details
+├── style.css           # Shared external stylesheet for all pages
+├── script.js           # Shared external JavaScript handling all 4 interactive features
+├── imagesalbalad.jpg   # Historic Al-Balad landmark photo
+├── imagescorniche.jpg  # Jeddah Corniche waterfront photo
+├── imagesredsea.jpg    # Red Sea coastline photo
+├── jeddah-audio.mp3    # Local audio clip
+└── jeddah-video.mp4    # Local video clip
+```
 
+---
 
-Pages Overview
+## Getting Started
 
-Page
+No build tools, package managers, or server setup are required.
 
-File
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Nasser-Harbi/discover-jeddah.git](https://github.com/Nasser-Harbi/discover-jeddah.git)
+   ```
+2. **Navigate into the folder:**
+   ```bash
+   cd discover-jeddah
+   ```
+3. **Open the site:**
+   Double-click `index.html` to launch it directly in any modern web browser (Chrome, Edge, Firefox, or Safari).
 
-Highlights
+---
 
-Home
+## Testing & Validation
 
-index.html
+- **Cross-Browser & Responsive Testing:** Verified across multiple desktop browsers and mobile viewports (`<= 768px`) — all navigation links, layouts, media players, form checks, and JavaScript interactions **Pass**.
+- **W3C Code Validation:** All 5 HTML files checked via the [W3C Markup Validation Service](https://validator.w3.org/) and `style.css` checked via the [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/) — **0 Errors / Pass**.
 
-Introduction to Jeddah, Al-Balad photo, interactive travel tip switcher, 3-column Flexbox highlights, ordered trip-planning steps, and Visit Saudi link.
+---
 
-About
+## Future Improvements
 
-about.html
-
-Website overview, Jeddah Corniche photo, interactive hover-highlight list, heritage blockquote, and UNESCO World Heritage link.
-
-Tours
-
-services.html
-
-4-package tour comparison table (in SAR), interactive Show/Hide daily schedule box, and a 2x2 CSS Grid of included services.
-
-Gallery
-
-gallery.html
-
-3-column Flexbox landmark gallery paired with local playable <audio controls> and <video controls> players.
-
-Contact
-
-contact.html
-
-Tour booking and inquiry form with text, email, dropdown, radio buttons, textarea, HTML5/JS validation, and office contact details.
-
-Getting Started
-
-No installation or build tools are required.
-
-Clone or download the repository:
-
-git clone https://github.com/<your-username>/discover-jeddah.git
-cd discover-jeddah
-
-
-Open the site:
-Double-click index.html to launch it directly in any modern web browser (Chrome, Edge, Firefox, or Safari), or serve it with the VS Code Live Server extension.
-
-Testing & Validation
-
-Cross-Browser Testing: Verified across two desktop browsers covering navigation, links, typography, images, tables, lists, form validation, audio/video playback, and all four JavaScript interactions — All Passed.
-
-Responsive Testing: Verified at mobile screen widths (<= 768px) using browser Developer Tools — Passed.
-
-Code Validation: All five HTML files and style.css passed the official W3C HTML Validator and W3C CSS Validator with 0 errors.
-
-Roadmap / Future Improvements
-
-Compress jeddah-video.mp4 into a smaller web-optimized clip for faster loading and lighter repository size.
-
-Add an Arabic / English language toggle.
-
-Add client-side filtering and price sorting on services.html.
-
-Connect the booking form on contact.html to a back-end API for saving reservations.
+- Compress the local MP4 video file for faster cloning and web loading.
+- Add an Arabic / English language toggle for bilingual visitors.
+- Add client-side filtering and price sorting on the Tours comparison table.
+- Connect the booking form to a backend service to store inquiries and send confirmation emails.
